@@ -361,6 +361,3 @@ Ensure the Prometheus datasource URL is set to `http://prometheus:9090` (Docker 
 - [ ] Alertmanager configuration file included
 - [ ] README.md with deployment steps
 
-## License
-
-This project is created for the Waybeyond Tech DevOps Assessment.
